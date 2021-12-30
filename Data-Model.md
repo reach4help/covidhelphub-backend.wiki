@@ -1,4 +1,5 @@
 
+```
 A -< B : A has one or more Bs, every B has an A
 B >- A
 
@@ -17,4 +18,4 @@ User -o Volunteer
      -o Manager
 Rule: Can't be both a director and a manager, other combos should be okay
 
-
+```
