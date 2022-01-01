@@ -19,23 +19,40 @@ A o-< B : A has one or more Bs, a B is optionally associated with an A
 A -o< B : A has zero or more Bs, every B has an A
 A o-o< B: A has zero or more Bs, a B is optionally associated with an A
 
-Programs o-o< Questions : Q can be generic or associated with a specific program.  A program can have 0 or more program specific qs
-           -< Requests >- Stage
+=========
+Questions
+=========
+Question >- Section >o-o Program
+                    >--- Resource (Program, Volunteer, or Beneficiary)
 
-Option A
-Requests >- Request Assignment -< Volunteers
-         >- Beneficiaries
+===================
+Request Assignments
+===================
 
-Option B - works for 
-Requests >- Volunteer
-         >- Beneficiary 
+Version 1
+----------
+Request >--- Volunteer
+        >--- Beneficiary 
 
-Program -< Program Assignment >- Volunteer
+Version 2
+---------
+Request >- Request Assignment -< Volunteer
+        >- Beneficiary
 
+
+=============================
+Volunteer Program Assignments
+=============================
+Volunteer --< Program Assignment >-- Program
+
+======
+People
+======
 User -o Volunteer
      -o Beneficiary
      -o Director
      -o Manager
+
 Rule: Can't be both a director and a manager, other combos should be okay
 
 ```
